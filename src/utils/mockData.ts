@@ -1,0 +1,58 @@
+import { Product } from '../types';
+
+export const mockProducts: Product[] = [
+  {
+    id: 1,
+    name: 'Wireless Headphones',
+    price: 99.99,
+    category: 'electronics',
+    description: 'High-quality wireless headphones with noise cancellation',
+    image: 'https://via.placeholder.com/300x200?text=Headphones',
+    stock: 15,
+  },
+  {
+    id: 2,
+    name: 'Smart Watch',
+    price: 249.99,
+    category: 'electronics',
+    description: 'Feature-rich smartwatch with health tracking',
+    image: 'https://via.placeholder.com/300x200?text=Smart+Watch',
+    stock: 8,
+  },
+  {
+    id: 3,
+    name: 'Running Shoes',
+    price: 79.99,
+    category: 'sports',
+    description: 'Comfortable running shoes for all terrains',
+    image: 'https://via.placeholder.com/300x200?text=Running+Shoes',
+    stock: 25,
+  },
+  {
+    id: 4,
+    name: 'Yoga Mat',
+    price: 29.99,
+    category: 'sports',
+    description: 'Non-slip yoga mat with carrying strap',
+    image: 'https://via.placeholder.com/300x200?text=Yoga+Mat',
+    stock: 40,
+  },
+  {
+    id: 5,
+    name: 'Coffee Maker',
+    price: 149.99,
+    category: 'home',
+    description: 'Programmable coffee maker with thermal carafe',
+    image: 'https://via.placeholder.com/300x200?text=Coffee+Maker',
+    stock: 12,
+  },
+  {
+    id: 6,
+    name: 'Desk Lamp',
+    price: 39.99,
+    category: 'home',
+    description: 'LED desk lamp with adjustable brightness',
+    image: 'https://via.placeholder.com/300x200?text=Desk+Lamp',
+    stock: 30,
+  },
+];
